@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students threshold="60">
+  <summary>
+    <count>12</count>
+    <mean>67.17</mean>
+    <min>29</min>
+    <max>94</max>
+  </summary>
+  <branches>
+    <branch name="CE">
+      <count>2</count>
+      <mean>70</mean>
+      <min>58</min>
+      <max>82</max>
+    </branch>
+    <branch name="CSE">
+      <count>4</count>
+      <mean>84</mean>
+      <min>63</min>
+      <max>94</max>
+    </branch>
+    <branch name="ECE">
+      <count>3</count>
+      <mean>50.67</mean>
+      <min>29</min>
+      <max>71</max>
+    </branch>
+    <branch name="ME">
+      <count>3</count>
+      <mean>59.33</mean>
+      <min>35</min>
+      <max>77</max>
+    </branch>
+  </branches>
+  <student id="S01">
+    <name>Aarav Sharma</name>
+    <branch>CSE</branch>
+    <score>88</score>
+    <status>Pass</status>
+  </student>
+  <student id="S02">
+    <name>Diya Verma</name>
+    <branch>CSE</branch>
+    <score>94</score>
+    <status>Pass</status>
+  </student>
+  <student id="S04">
+    <name>Meera Nair</name>
+    <branch>ECE</branch>
+    <score>71</score>
+    <status>Pass</status>
+  </student>
+  <student id="S06">
+    <name>Sneha Patel</name>
+    <branch>ME</branch>
+    <score>77</score>
+    <status>Pass</status>
+  </student>
+  <student id="S07">
+    <name>Isha Kapoor</name>
+    <branch>CSE</branch>
+    <score>63</score>
+    <status>Pass</status>
+  </student>
+  <student id="S09">
+    <name>Tanvi Joshi</name>
+    <branch>CE</branch>
+    <score>82</score>
+    <status>Pass</status>
+  </student>
+  <student id="S11">
+    <name>Nisha Rao</name>
+    <branch>ME</branch>
+    <score>66</score>
+    <status>Pass</status>
+  </student>
+  <student id="S12">
+    <name>Varun Iyer</name>
+    <branch>CSE</branch>
+    <score>91</score>
+    <status>Pass</status>
+  </student>
+</students>

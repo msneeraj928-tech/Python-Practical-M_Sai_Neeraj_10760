@@ -1,0 +1,24 @@
+2026-12-18 08:00:00 INFO Server started on port 8080
+2026-12-18 08:07:00 INFO User login successful for user admin
+2026-12-18 08:17:00 INFO Request processed in 120 ms
+2026-12-18 08:30:00 WARNING Disk usage high on volume data
+2026-12-18 08:46:00 INFO User login successful for user guest
+2026-12-18 09:05:00 ERROR Database connection timeout after 30 seconds
+2026-12-18 09:12:00 INFO Request processed in 95 ms
+2026-12-18 09:22:00 WARNING Memory usage above threshold
+2026-12-18 09:35:00 ERROR Failed to write session data to disk
+2026-12-18 09:51:00 INFO Cache refreshed successfully
+2026-12-18 10:10:00 INFO User logout successful for user guest
+2026-12-18 10:17:00 WARNING Slow request detected on endpoint orders
+2026-12-18 10:27:00 ERROR Database connection timeout after 30 seconds
+2026-12-18 10:40:00 INFO Request processed in 210 ms
+2026-12-18 10:56:00 INFO Backup job completed successfully
+2026-12-18 11:15:00 WARNING Disk usage high on volume logs
+2026-12-18 11:22:00 INFO User login successful for user admin
+2026-12-18 11:32:00 ERROR Unhandled exception in payment service
+2026-12-18 11:45:00 INFO Request processed in 88 ms
+2026-12-18 12:01:00 WARNING Certificate expires in 10 days
+2026-12-18 12:20:00 INFO Health check passed
+2026-12-18 12:27:00 ERROR Failed to write session data to disk
+2026-12-18 12:37:00 INFO Configuration reloaded successfully
+2026-12-18 12:50:00 INFO Server shutdown requested by admin

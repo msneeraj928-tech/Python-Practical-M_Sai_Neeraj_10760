@@ -1,0 +1,19 @@
+Order_ID,Date,Region,Category,Product,Units_Sold,Unit_Price,Total_Sales
+1001,2026-01-05,North,Electronics,Laptop,2,55000.0,110000.0
+1002,2026-01-12,South,Furniture,Office Chair,5,6500.0,32500.0
+1003,2026-01-18,East,Stationery,Notebook Pack,40,250.0,10000.0
+1004,2026-02-02,West,Electronics,Smartphone,3,22000.0,66000.0
+1005,2026-02-09,North,Furniture,Desk,6,9000.0,54000.0
+1006,2026-02-15,South,Electronics,Headphones,12,2500.0,30000.0
+1007,2026-02-21,East,Stationery,Pen Set,60,180.0,10800.0
+1008,2026-03-03,West,Furniture,Bookshelf,4,4500.0,18000.0
+1009,2026-03-10,North,Electronics,Monitor,6,12000.0,72000.0
+1010,2026-03-17,North,Stationery,Planner,25,7750.0,193750.0
+1011,2026-03-26,South,Electronics,Laptop,1,55000.0,55000.0
+1012,2026-04-04,East,Furniture,Office Chair,8,6500.0,52000.0
+1013,2026-04-11,West,Stationery,Notebook Pack,6,250.0,1500.0
+1014,2026-04-19,North,Electronics,Smartphone,5,22000.0,110000.0
+1015,2026-04-27,North,Furniture,Desk,3,9000.0,27000.0
+1016,2026-05-06,East,Electronics,Monitor,4,12000.0,48000.0
+1017,2026-05-14,West,Furniture,Desk,6,7750.0,46500.0
+1018,2026-05-22,North,Stationery,Pen Set,35,180.0,6300.0

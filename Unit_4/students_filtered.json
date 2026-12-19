@@ -1,0 +1,93 @@
+{
+    "threshold": 60,
+    "summary_all_students": {
+        "count": 12,
+        "mean": 67.17,
+        "min": 29,
+        "max": 94
+    },
+    "summary_by_branch": {
+        "CE": {
+            "count": 2,
+            "mean": 70,
+            "min": 58,
+            "max": 82
+        },
+        "CSE": {
+            "count": 4,
+            "mean": 84,
+            "min": 63,
+            "max": 94
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 50.67,
+            "min": 29,
+            "max": 71
+        },
+        "ME": {
+            "count": 3,
+            "mean": 59.33,
+            "min": 35,
+            "max": 77
+        }
+    },
+    "records": [
+        {
+            "ID": "S01",
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S02",
+            "Name": "Diya Verma",
+            "Branch": "CSE",
+            "Score": 94,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S04",
+            "Name": "Meera Nair",
+            "Branch": "ECE",
+            "Score": 71,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S06",
+            "Name": "Sneha Patel",
+            "Branch": "ME",
+            "Score": 77,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S07",
+            "Name": "Isha Kapoor",
+            "Branch": "CSE",
+            "Score": 63,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S09",
+            "Name": "Tanvi Joshi",
+            "Branch": "CE",
+            "Score": 82,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S11",
+            "Name": "Nisha Rao",
+            "Branch": "ME",
+            "Score": 66,
+            "Status": "Pass"
+        },
+        {
+            "ID": "S12",
+            "Name": "Varun Iyer",
+            "Branch": "CSE",
+            "Score": 91,
+            "Status": "Pass"
+        }
+    ]
+}
